@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Joyeux Noël, Naomie</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Joyeux Noël, Naomie">
+<meta property="og:description" content="Le peuple qui marchait dans les ténèbres…">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ndz24.github.io/une-grande-lumiere/">
+<meta property="og:image" content="https://ndz24.github.io/une-grande-lumiere/apercu.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23ffc928'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,600&family=Parisienne&display=swap">
+<style>
+:root{color-scheme:light;--vin:#2b2f74;--ink:#1d1f45}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+html{background:#0a0e2c}
+body{margin:0;color:var(--ink);font:500 21px/1.38 Cormorant,Georgia,serif;overflow:hidden}
+.ciel{position:fixed;inset:0;overflow:hidden;background:radial-gradient(circle at 50% 44%,#ffd98f 0 min(37vw,27vh),#ffd98f00 calc(min(37vw,27vh) + 1px)),radial-gradient(circle at 50% 44%,#ffe9b8,#ffe0a800 62vh),linear-gradient(#86a5df,#cbc6e2 36%,#ffdcae 70%,#ffc684)}
+#hiver{background:radial-gradient(circle at 50% 44%,#39428f 0 min(37vw,27vh),#39428f00 calc(min(37vw,27vh) + 1px)),linear-gradient(#0a0e2c,#1f2660 60%,#3f4183);transition:opacity 4.5s ease-in-out}
+.ciel svg{position:absolute;left:0;bottom:0;width:100%;height:25vh}
+#astre{position:fixed;left:calc(50% + min(35vw,31vh));top:19vh;width:0;height:0;overflow:visible;transform:scale(.42);transition:transform 5s ease-in-out}
+#astre svg{position:absolute;left:-300px;top:-300px;width:600px;height:600px;overflow:visible}
+#rayon,#lueur{opacity:.25;transition:opacity 4s 1s}
+.ete #astre{transform:scale(1)}.ete #rayon,.ete #lueur{opacity:1}
+#scene{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.vol{position:fixed;inset:0;pointer-events:none;transition:opacity 3s}
+.vol i{position:absolute;top:-16px;animation:tombe linear infinite}
+#neige i{top:auto;border-radius:50%;background:#fff;animation-name:scintille}
+@keyframes scintille{50%{opacity:.12}}
+#petales{opacity:0}#petales i{width:6px;height:6px;border-radius:50%;background:#fff3c4;box-shadow:0 0 8px 2px #ffd976}
+@keyframes tombe{to{transform:translate(var(--x),106vh) rotate(var(--r))}}
+main{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:clamp(14px,3vh,40px) 20px clamp(12px,2.6vh,28px);text-align:center;pointer-events:none}
+main button{pointer-events:auto}
+.mots{display:grid;width:100%;max-width:620px}
+.mots>*{grid-area:1/1;margin:0;font:italic 600 clamp(21px,min(6.6vw,3.7vh),36px)/1.1 Cormorant,Georgia,serif;text-wrap:balance;transition:opacity 1.8s}
+#a{color:#fff}#a small{display:block;font:500 20px/1.3 Cormorant,Georgia,serif;margin-bottom:4px}
+#b{opacity:0;transition-delay:2.6s}#b small{display:block;font:500 15px/1.2 Cormorant,Georgia,serif;margin-top:2px}
+.ete #hiver,.ete #neige,.ete #a{opacity:0}.ete #b,.ete #petales{opacity:1}
+button{font:600 20px/1 Cormorant,Georgia,serif;min-height:50px;padding:0 28px 2px;border:0;border-radius:25px;background:#fffaf2;color:var(--vin);cursor:pointer;transition:opacity .8s}
+button:hover{background:#fff}button:disabled{opacity:0}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#son{position:fixed;right:14px;bottom:clamp(12px,2.6vh,28px);width:50px;padding:0;display:grid;place-items:center}
+#son[hidden]{display:none}#son svg{width:24px}#son .non{display:none}#son[aria-pressed=true] .non{display:inline}
+dialog{border:0;padding:0;margin:auto auto 14px;width:min(520px,calc(100vw - 28px));max-height:76%;overflow:auto;background:#fffaf2;color:var(--ink);border-radius:6px;box-shadow:0 -10px 50px #14163f66}
+dialog[open]{animation:up 1s ease-out}
+dialog::backdrop{background:linear-gradient(#14163f00,#14163f99)}
+@keyframes up{from{transform:translateY(70px);opacity:0}}
+#lettre{padding:26px clamp(22px,6vw,40px) 24px;outline:none}
+h1{font:italic 600 clamp(31px,8vw,40px)/1.05 Cormorant,Georgia,serif;color:var(--vin);margin:0 0 14px}
+#lettre p{margin:0 0 13px}
+#lettre .s{font:400 38px/1.1 Parisienne,cursive;color:var(--vin);text-align:right;margin:4px 0 16px}
+#fermer{background:var(--vin);color:#fff;width:100%}
+#fermer:focus-visible{outline-color:var(--vin)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.vol{display:none}}
+</style></head><body>
+<div class="ciel"><svg viewBox="-1500 0 4000 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#b58fb0" d="M-1500 120Q-1200 40-900 100T-300 90T200 104T560 70T1000 110T1500 60T2100 110T2500 80V260H-1500z"/><g fill="#8a6a98"><path d="M640 92h34v-22h22v14h16v-24h30v16h20v-10h26v40H640zM650 70a11 11 0 0 1 22 0zM716 60a11 11 0 0 1 22 0zM250 116h30v-20h26v10h18v-16h24v36H250zM280 96a13 13 0 0 1 26 0z"/><path d="M600 60q6-16 12 0v44h-12zM622 70q5-16 10 0v34h-10zM364 76q6-16 12 0v44h-12z"/></g><g fill="#ffe9a8"><path d="M652 78h5v8h-5zM683 78h5v9h-5zM722 72h5v8h-5zM750 84h5v8h-5zM774 78h5v8h-5zM262 104h5v7h-5zM290 104h5v8h-5zM330 98h5v8h-5z"/></g><path fill="#6d5a92" d="M-1500 170Q-1100 110-700 160T0 140T500 168T1000 138T1700 165T2500 140V260H-1500z"/></svg></div><div class="ciel" id="hiver"><svg viewBox="-1500 0 4000 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path fill="#1a1f55" d="M-1500 120Q-1200 40-900 100T-300 90T200 104T560 70T1000 110T1500 60T2100 110T2500 80V260H-1500z"/><g fill="#10143c"><path d="M640 92h34v-22h22v14h16v-24h30v16h20v-10h26v40H640zM650 70a11 11 0 0 1 22 0zM716 60a11 11 0 0 1 22 0zM250 116h30v-20h26v10h18v-16h24v36H250zM280 96a13 13 0 0 1 26 0z"/><path d="M600 60q6-16 12 0v44h-12zM622 70q5-16 10 0v34h-10zM364 76q6-16 12 0v44h-12z"/></g><g fill="#ffc65c"><path d="M652 78h5v8h-5zM683 78h5v9h-5zM722 72h5v8h-5zM750 84h5v8h-5zM774 78h5v8h-5zM262 104h5v7h-5zM290 104h5v8h-5zM330 98h5v8h-5z"/></g><path fill="#0c1033" d="M-1500 170Q-1100 110-700 160T0 140T500 168T1000 138T1700 165T2500 140V260H-1500z"/></svg></div>
+<div id="astre" aria-hidden="true"><svg viewBox="-300 -300 600 600"><defs><radialGradient id="g1"><stop stop-color="#fff6d2"/><stop offset=".35" stop-color="#ffe49a" stop-opacity=".55"/><stop offset="1" stop-color="#ffe49a" stop-opacity="0"/></radialGradient><linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="-190" y2="420"><stop stop-color="#fff3c4" stop-opacity=".75"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></linearGradient></defs><path id="rayon" fill="url(#g2)" d="M0 0L-330 400L-60 460z"/><circle id="lueur" r="100" fill="url(#g1)"/><path fill="#fffdf0" d="M0-62Q3-6 34 0Q3 6 0 96Q-3 6-34 0Q-3-6 0-62zM0-14L15-15L14 0L15 15L0 14L-15 15L-14 0L-15-15z"/></svg></div>
+<canvas id="scene" role="img" aria-label="Un bouquet de lis blancs, de roses, d’étoiles de Bethléem et de rameaux d’olivier noué d’un ruban doré. Fais glisser pour le tourner."></canvas>
+<div class="vol" id="neige" aria-hidden="true"></div><div class="vol" id="petales" aria-hidden="true"></div>
+<main>
+<div class="mots" aria-live="polite">
+<p id="a"><small>Pour Naomie</small>« Le peuple qui marchait dans les ténèbres…</p>
+<p id="b" aria-hidden="true">… voit une grande lumière. »<small>Ésaïe 9</small></p>
+</div>
+<button id="go">Laisser entrer la lumière</button>
+</main>
+<button id="son" hidden aria-pressed="false" aria-label="Couper la musique"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path class="non" d="M3 3l18 18"/></svg></button>
+<audio id="piano" src="musique.m4a" preload="auto" loop playsinline></audio>
+<dialog id="carte" aria-labelledby="t">
+<div id="lettre" tabindex="-1" autofocus>
+<h1 id="t">Joyeux Noël, Naomie</h1>
+<p>Je sais ce que Noël représente pour toi, alors je voulais t’offrir plus qu’un simple message.</p>
+<p>Dans ce bouquet, il y a des lis, ceux dont Jésus dit que même Salomon, dans toute sa gloire, n’a pas été vêtu comme l’un d’eux. Il y a aussi des étoiles de Bethléem, des roses, et quelques rameaux d’olivier pour la paix.</p>
+<p>Que cette lumière née à Bethléem t’accompagne aujourd’hui et toute l’année qui vient. Qu’elle te garde dans la joie, toi et tous ceux que tu aimes.</p>
+<p>Je te souhaite un Noël béni.</p>
+<p class="s">Brian</p>
+<button id="fermer">Revenir au bouquet</button>
+</div></dialog>
+<script src="three.min.js"></script><script src="bouquet.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),n=(a,b)=>a+Math.random()*(b-a),calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const vol=(id,k,f)=>$(id).innerHTML=Array.from({length:k},()=>`<i style="left:${n(0,100).toFixed(1)}%;--x:${n(-70,70).toFixed()}px;--r:${n(200,700).toFixed()}deg;animation-duration:${n(9,20).toFixed(1)}s;animation-delay:-${n(0,20).toFixed(1)}s;opacity:${n(.5,.95).toFixed(2)};${f()}"></i>`).join('');
+vol('neige',60,()=>{const s=n(1.5,4).toFixed(1);return `top:${n(0,62).toFixed(1)}%;width:${s}px;height:${s}px;animation-duration:${n(2,6).toFixed(1)}s`});
+vol('petales',22,()=>'');
+let bouquet=null,ete=false,reprendre=false;
+const piano=$('piano');
+try{bouquet=creerBouquet($('scene'),calme)}catch(e){console.error(e)}
+const go=$('go'),carte=$('carte'),son=$('son');
+go.addEventListener('click',()=>{
+  if(ete){carte.showModal();carte.scrollTop=0;return}
+  ete=true;document.body.className='ete';go.disabled=true;if(bouquet)bouquet.eclore();
+  $('a').setAttribute('aria-hidden','true');$('b').removeAttribute('aria-hidden');
+  son.hidden=false;jouer();
+  setTimeout(()=>{go.textContent='Lire mon mot';go.disabled=false},calme?0:6500);
+});
+const etat=()=>{const c=piano.paused;son.setAttribute('aria-pressed',c);son.setAttribute('aria-label',c?'Mettre la musique':'Couper la musique')};
+function jouer(){const p=piano.play();if(p)p.catch(etat)}
+piano.addEventListener('play',etat);piano.addEventListener('pause',etat);
+son.addEventListener('click',()=>piano.paused?jouer():piano.pause());
+document.addEventListener('visibilitychange',()=>{if(document.hidden){reprendre=!piano.paused;piano.pause()}else if(reprendre)jouer()});
+$('fermer').addEventListener('click',()=>carte.close());
+carte.addEventListener('click',e=>{if(e.target===carte)carte.close()});
+}
+</script></body></html>
